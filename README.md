@@ -12,6 +12,6 @@ A simple web-based Internship Finder project developed to help users explore int
 - HTML
 - CSS
 - JavaScript
-
+  
 ## Project Purpose
 This is my first individual web development project, created to practise my frontend development skills and gain hands-on experience.
